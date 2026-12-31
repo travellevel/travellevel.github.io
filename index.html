@@ -1,21 +1,195 @@
-<!DOCTYPE html>
-<html lang="zh">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Yicheng Zhao — Personal Homepage</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yicheng Zhao | Academic Homepage</title>
+
   <style>
-    body { font-family: sans-serif; max-width: 600px; margin: 60px auto; padding: 0 20px; line-height: 1.6; }
-    .name { font-size: 1.8em; font-weight: bold; margin-bottom: 0.2em; }
-    .meta { color: #444; }
-    .email { font-family: monospace; }
+    body {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 7vh 6% 60px;
+      color: #26364a;
+      background: #fff;
+      font: 17px/1.75 Georgia, "Times New Roman", serif;
+      overflow-wrap: anywhere;
+    }
+
+    header {
+      border-top: 4px solid #184c73;
+      padding: 32px 0;
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 52px);
+      line-height: 1.2;
+    }
+
+    h1 span {
+      font: 400 .55em sans-serif;
+      color: #526579;
+    }
+
+    .affiliation {
+      margin-top: 10px;
+      font-size: 19px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 22px;
+      margin-top: 16px;
+      font: 15px/1.6 Arial, sans-serif;
+    }
+
+    a {
+      color: #075a91;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      color: #903b23;
+    }
+
+    section {
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      gap: 24px;
+      border-top: 1px solid #d7dfe6;
+      padding: 28px 0;
+    }
+
+    h2 {
+      color: #184c73;
+      font-size: 21px;
+      line-height: 1.45;
+    }
+
+    h3 {
+      font-size: 18px;
+      line-height: 1.65;
+    }
+
+    article + article {
+      margin-top: 20px;
+    }
+
+    .meta {
+      color: #53657a;
+      font-size: 16px;
+    }
+
+    /* 移动端适配 */
+    @media (max-width: 650px) {
+      section {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 22px 0;
+      }
+
+      body {
+        padding-top: 28px;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <div class="name">Yicheng Zhao</div>
-  <div class="meta">
-    <div class="email">
-      Email: 1427658242@qq.com
-    </div>
-  </div>
+
+  <!-- 个人基本信息 -->
+  <header>
+    <h1>
+      Yicheng Zhao
+    </h1>
+
+    <p class="affiliation">
+      Email:1427658242@qq.com
+    </p>
+
+    <!-- 联系方式和学术主页 -->
+    <nav aria-label="Contact and academic profiles">
+
+      <a href="mailto:name@example.edu">
+
+      </a>
+
+      <a href="https://openreview.net/profile?id=~First_Last1">
+
+      </a>
+
+      <a href="https://scholar.google.com/citations?user=YOUR_ID">
+
+      </a>
+
+      <a href="https://github.com/YOUR_USERNAME">
+
+      </a>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 个人介绍 -->
+    <section>
+      <h2>Biography</h2>
+
+      <p>
+
+      </p>
+    </section>
+
+    <!-- 研究方向 -->
+    <section>
+      <h2>Research Interests</h2>
+
+      <p>
+
+      </p>
+    </section>
+
+    <!-- 教育经历 -->
+    <section>
+      <h2>Education</h2>
+
+      <div>
+        <h3>[Undergraguate] </h3>
+
+        <p class="meta">
+          [sdu] · [2023] – [2027]
+        </p>
+      </div>
+    </section>
+
+    <!-- 论文发表，暂无论文可以删除此部分 -->
+    <section>
+      <h2>Publications</h2>
+
+      <div>
+
+        <!-- 每篇论文对应一个 article -->
+        <article>
+          <h3></h3>
+
+          <p>
+          
+          </p>
+
+          <p class="meta">
+
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
 </body>
 </html>
